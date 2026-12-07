@@ -2,35 +2,42 @@
 ## Department of Computer Science and Engineering
 ### CSE110 (Object Oriented Programming) — Term Project Report
 
-- **Project Title:** Gym Tracker — Workout & Club Management System
+- **Project Title:** Gym Tracker: Workout & Club Management System
 - **Course Code:** CSE110 (Object Oriented Programming)
-- **Course Instructor:** Fouzia Risdin, Lecturer, CSE
-- **Submitted By:** `[Your Full Name]`, ID: `[Your Student ID]`, Section: `[Your Section]`
+- **Course Instructor:** Fouzia Risdin, Lecturer, Department of CSE
+- **Group:** Group 1
+
+### Group 1 Members
+| SL | Student Name | Student ID |
+| :-: | :--- | :--- |
+| 1 | Mjedul Islam Refat | `2025-2-60-197` |
+| 2 | Imtiaz Hossain Mridha Ishan | `2024-3-60-109` |
+| 3 | Nishat Akter | `2025-1-60-264` |
+| 4 | Rafiuzzaman | `2025-2-60-347` |
+| 5 | Md. Tahmid Rahman Prapon | `2025-2-60-307` |
 
 ---
 
 ## 1. Introduction & Topic Description
-**Gym Tracker** is a Java desktop application developed with a **Java Swing** graphical user interface to manage gym members, certified trainers, daily strength and cardio workouts, and monthly fee/salary calculations. All records are saved automatically to local text files (`data/members.txt`, `data/trainers.txt`, `data/workouts.txt`) so data persists across sessions.
+**Gym Tracker: Workout & Club Management System** is a Java-based Information System developed with a **Java Swing** graphical user interface to manage daily gym operations. It enables gym staff to register and search members, calculate member BMI automatically, assign certified personal trainers, log both Strength and Cardio workout sessions, compute monthly membership fees and trainer commissions, and persist all records automatically to local text files (`data/members.txt`, `data/trainers.txt`, `data/workouts.txt`).
 
 ---
 
 ## 2. Key Features
-1. **Member Management:** Add, update, delete, and search members by ID or name, calculate BMI automatically, select a membership plan (`Basic`, `Standard`, `Premium`), and assign a personal trainer.
-2. **Trainer Management:** Add and remove trainers, view assigned trainee counts, and automatically compute monthly salary (`Base Salary + BDT 750 × Trainees`).
-3. **Workout Logbook (Method Overloading):** Log **Strength** workouts (sets, reps, weight) or **Cardio** workouts (duration, calories) and filter history by member.
-4. **Summary & Polymorphism View:** Displays total revenue, trainer payroll, and a unified `ArrayList<Person>` table calling overridden `getRole()` and `calculateMonthlyAmount()` methods on both `Trainer` and `Member` objects.
-5. **File Persistence:** Saves and loads all records using `BufferedReader` and `BufferedWriter`.
+1. **Member Management:** Add, update, delete, and search members by ID or name; choose `Basic`, `Standard`, or `Premium` plans; automatically calculate BMI & health status; and assign a personal trainer.
+2. **Trainer Management & Payroll:** Register and manage trainers with specialty, experience, base salary, and automatic monthly commission (`+BDT 750` per assigned trainee).
+3. **Dual-Mode Workout Logbook:** Log **Strength** sessions (`sets`, `reps`, `weightKg`) and **Cardio** sessions (`durationMinutes`, `caloriesBurned`) using overloaded methods, and filter workout history by member.
+4. **Polymorphic Summary View:** Displays total members, trainers, workouts, monthly revenue, and trainer payroll by iterating over a unified `ArrayList<Person>` combining `Trainer` and `Member` objects.
+5. **Automatic File Persistence & Error Handling:** Reads and writes text files using `BufferedReader` and `BufferedWriter`, while gracefully catching invalid inputs, duplicate IDs, missing records, numeric format errors, and I/O errors.
 
 ---
 
-## 3. OOP Concepts & Rubric Mapping
-- **Classes & Encapsulation:** 12 clean classes/interfaces in package `gym`; all model fields are `private` with public getters and setters.
-- **Abstract Class & Inheritance:** `abstract class Person` is extended by `Member` and `Trainer`.
-- **Interface:** `Identifiable` (`getId()`, `getSummary()`) implemented by `Person` and `WorkoutLog`.
-- **Association & Composition:** `Member` holds a `Trainer` object reference (Aggregation) and owns `ArrayList<WorkoutLog>` (Composition).
-- **Polymorphism:** Method overriding (`getRole()`, `calculateMonthlyAmount()`, `getSummary()`) and method overloading (`addWorkout(...)` for Strength vs. Cardio).
-- **Collections & Generics:** Generic `DataManager<T extends Identifiable>` backed by `ArrayList<T>` and `HashMap<String, T>`.
-- **File Handling & Exception Handling:** `FileHandler` with `BufferedReader`/`BufferedWriter` + 3 custom checked exceptions (`DuplicateIdException`, `NotFoundException`, `InvalidDataException`) plus `NumberFormatException` and `IOException`.
+## 3. Object-Oriented Principles & Rubric Alignment
+- **Classes, Objects & Encapsulation:** 12 structured classes/interfaces inside package `gym`; all model attributes are `private` with `public` getters and setters.
+- **Abstract Class, Inheritance & Interface:** `abstract class Person` implements `Identifiable` and is extended by `Member` and `Trainer`; `WorkoutLog` also implements `Identifiable`.
+- **Association, Aggregation & Composition:** `Member` holds a `Trainer` object reference (Aggregation, `0..*` to `0..1`) and owns `ArrayList<WorkoutLog>` (Composition, `1` to `0..*`).
+- **Polymorphism:** Runtime method overriding (`getRole()`, `calculateMonthlyAmount()`, `getSummary()`) dispatched via `ArrayList<Person>`, plus compile-time method overloading (`addWorkout(...)` in `Member` and overloaded constructors in `WorkoutLog`).
+- **Collections, Generics, File I/O & Exception Handling:** Bounded generic `DataManager<T extends Identifiable>` (`ArrayList` + `HashMap`), `FileHandler` (`BufferedReader`/`BufferedWriter`), and 3 custom checked exceptions (`DuplicateIdException`, `NotFoundException`, `InvalidDataException`) alongside `NumberFormatException` and `IOException`.
 
 ---
 
@@ -40,7 +47,7 @@
 
 ---
 
-## 5. Application Screenshots
+## 5. Application Screenshots (Bonus GUI)
 
 ![Members Tab](screenshots/01_members.png)
 ![Trainers Tab](screenshots/02_trainers.png)
