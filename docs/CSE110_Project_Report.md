@@ -1525,3 +1525,22 @@ public class Main {
 }
 
 ```
+
+---
+
+## 7. Conclusion
+Through **Gym Tracker**, Group 1 successfully designed and implemented a complete, persistent Java Swing application that fulfills all CSE110 Object Oriented Programming requirements and bonus objectives. Separating domain models, generic collection management, custom exception handling, file persistence, and the Swing interface results in clean, maintainable, and extensible object-oriented software.
+
+---
+
+## 8. Team Member Contributions
+All five members of Group 1 collaborated throughout the planning, implementation, testing, and documentation phases of the project:
+
+| SL | Student Name | Student ID | Key Responsibilities | Share |
+| :-: | :--- | :--- | :--- | :-: |
+| 1 | Mjedul Islam Refat | `2025-2-60-197` | Core OOP architecture (`Identifiable`, `Person`, `Member`, `Trainer`), inheritance, association & polymorphism | **30%** |
+| 2 | Imtiaz Hossain Mridha Ishan | `2024-3-60-109` | Java Swing GUI development (`GymGUI`, `Main`), 4-tab layout, table updates & event handling | **20%** |
+| 3 | Nishat Akter | `2025-1-60-264` | Generic collection manager (`DataManager<T>`), custom exception classes & input validation | **15%** |
+| 4 | Rafiuzzaman | `2025-2-60-347` | Workout tracking module (`WorkoutLog` overloading) & text-file persistence (`FileHandler`) | **20%** |
+| 5 | Md. Tahmid Rahman Prapon | `2025-2-60-307` | UML Diagram design, application testing, GUI screenshots & final report documentation | **15%** |
+| | **Total Group Contribution** | | | **100%** |
