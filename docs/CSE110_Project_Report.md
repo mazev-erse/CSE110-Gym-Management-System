@@ -10,7 +10,7 @@
 ### Group 1 Members
 | SL | Student Name | Student ID |
 | :-: | :--- | :--- |
-| 1 | Mjedul Islam Refat | `2025-2-60-197` |
+| 1 | Majedul Islam Refat | `2025-2-60-197` |
 | 2 | Imtiaz Hossain Mridha Ishan | `2024-3-60-109` |
 | 3 | Nishat Akter | `2025-1-60-264` |
 | 4 | Rafiuzzaman | `2025-2-60-347` |
@@ -1538,7 +1538,7 @@ All five members of Group 1 collaborated throughout the planning, implementation
 
 | SL | Student Name | Student ID | Key Responsibilities | Share |
 | :-: | :--- | :--- | :--- | :-: |
-| 1 | Mjedul Islam Refat | `2025-2-60-197` | Core OOP architecture (`Identifiable`, `Person`, `Member`, `Trainer`), inheritance, association & polymorphism | **30%** |
+| 1 | Majedul Islam Refat | `2025-2-60-197` | Core OOP architecture (`Identifiable`, `Person`, `Member`, `Trainer`), inheritance, association & polymorphism | **30%** |
 | 2 | Imtiaz Hossain Mridha Ishan | `2024-3-60-109` | Java Swing GUI development (`GymGUI`, `Main`), 4-tab layout, table updates & event handling | **20%** |
 | 3 | Nishat Akter | `2025-1-60-264` | Generic collection manager (`DataManager<T>`), custom exception classes & input validation | **15%** |
 | 4 | Rafiuzzaman | `2025-2-60-347` | Workout tracking module (`WorkoutLog` overloading) & text-file persistence (`FileHandler`) | **20%** |
